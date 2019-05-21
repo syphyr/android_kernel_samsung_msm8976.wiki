@@ -4,9 +4,7 @@ Wireguard has been added as a git submodule.  Use the following command to downl
 
 git submodule add https://git.zx2c4.com/WireGuard net/wireguard
 
-The patch below must also be applied to the wireguard submodule because wireguard does not support
-the latest backport commits to 3.10 kernel.  The function for rt6_get_cookie() has already been backported to
-the 3.10 kernel which requires the change below to wireguard.
+The patch below must also be applied to the wireguard submodule because wireguard does not support the latest backport commits to 3.10 kernel.  The function for rt6_get_cookie() has already been backported to the 3.10 kernel which requires the change below to wireguard.
 
 <pre><code>
 Author: syphyr <syphyr@gmail.com>
